@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+
+.romantic-bg {
+  background: linear-gradient(
+    135deg,
+    #ffb3d9 0%,
+    #ff94c2 25%,
+    #d28eff 60%,
+    #b47fff 100%
+  );
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.transition-bg {
+  background: linear-gradient(135deg, #ffb3d9, #f8a1c4, #d7a0f5);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+
+.swiper-button-prev,
+.swiper-button-next {
+  color: #e91e63 !important; /* Romantic Pink */
+  font-weight: bold;
+  --swiper-navigation-size: 28px; /* Arrow size */
+  text-shadow: 0 3px 12px rgba(255, 20, 120, 0.4);
+}
+
+/* Hover Glow Effect */
+.swiper-button-prev:hover,
+.swiper-button-next:hover {
+  color: #ff0059 !important;
+  text-shadow: 0 5px 16px rgba(255, 10, 90, 0.7);
+}
+
+/* ❤️ Falling Hearts */
+@keyframes heartFloat {
+  0% { transform: translateY(110vh) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-20vh) rotate(360deg); opacity: 0; }
+}
+
+.animate-heartFloat {
+  animation: heartFloat linear infinite;
+}
+
+/* 😢 Shake effect for NO */
+.shake {
+  animation: shakeEffect 0.5s;
+}
+
+@keyframes shakeEffect {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  50% { transform: translateX(10px); }
+  75% { transform: translateX(-10px); }
+}
+
