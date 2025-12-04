@@ -47,7 +47,17 @@ function Video() {
             className="w-full max-h-[70vh] rounded-2xl shadow-2xl"
             controls
           >
-            <source src="/special.mp4" type="video/mp4" />
+            <source src="/khushi.mp4" type="video/mp4" />
+          </video>
+        </SwiperSlide>
+        {/* 👉 Slide 3 */}
+
+        <SwiperSlide>
+          <video
+            className="w-full max-h-[70vh] rounded-2xl shadow-2xl"
+            controls
+          >
+            <source src="/khushi1.mp4" type="video/mp4" />
           </video>
         </SwiperSlide>
       </Swiper>
